@@ -1,6 +1,6 @@
 # Packets exchange
 This is technical oriented.
 
-* Login with character
+* [Login with existing character](https://github.com/coreuo/coreuo/wiki/Login-with-existing-character)
 * Open character paperdoll
 * Open character backpack
