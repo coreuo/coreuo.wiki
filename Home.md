@@ -2,5 +2,5 @@
 This is technical oriented.
 
 * [Login with existing character](https://github.com/coreuo/coreuo/wiki/Login-with-existing-character)
-* Open character paperdoll
+* [Open character paperdoll](https://github.com/coreuo/coreuo/wiki/Open-character-paperdoll)
 * Open character backpack
