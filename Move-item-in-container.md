@@ -10,7 +10,7 @@ Packets exchange during moving item in container.
 
 * `1D40000023`
 
-**3. &#x1F534; SERVER SupportedFeatures**
+**3. &#x1F534; SERVER RemoveEntity**
 
 * `7b5024f4` _(Huffman)_
 
