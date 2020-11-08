@@ -1,108 +1,120 @@
-Packets exchange during moving item in container.
+**1. &#x1F535; CLIENT [Pick Up Item](https://docs.polserver.com/packets/index.php?Packet=0x07)**
 
-**1. &#x1F535; CLIENT PickItem**
+<pre>00000000   07 40 00 00 3D 00 01                               ·@··=··         
+</pre>
 
-* `07400000230001`
+**2. &#x1F534; SERVER [Delete Object](https://docs.polserver.com/packets/index.php?Packet=0x1D)**
 
-**2. &#x1F534; SERVER RemoveEntity**
+<pre>00000000   1D 40 00 00 3D                                     ·@··=           
+</pre>
 
-* `7b5024f4` _(Huffman)_
+**3. &#x1F534; SERVER [Delete Object](https://docs.polserver.com/packets/index.php?Packet=0x1D)**
 
-* `1D40000023`
+<pre>00000000   1D 40 00 00 3D                                     ·@··=           
+</pre>
 
-**3. &#x1F534; SERVER RemoveEntity**
+**4. &#x1F534; SERVER [Play Sound Effect](https://docs.polserver.com/packets/index.php?Packet=0x54)**
 
-* `7b5024f4` _(Huffman)_
+<pre>00000000   54 01 00 57 00 00 0D AF  0A 0E 00 0E               T··W········    
+</pre>
 
-* `1D40000023`
+**5. &#x1F534; SERVER [Status Bar Info](https://docs.polserver.com/packets/index.php?Packet=0x11)**
 
-**4. &#x1F534; SERVER PlaySound**
+<pre>00000000   11 00 79 00 00 00 02 47  65 6E 65 72 69 63 20 50   ··y····Generic P
+00000010   6C 61 79 65 72 00 00 00  00 00 00 00 00 00 00 00   layer···········
+00000020   00 00 00 00 00 00 43 00  43 00 06 00 00 23 00 23   ······C·C····#·#
+00000030   00 0A 00 23 00 23 00 0A  00 0A 00 00 03 E8 00 02   ···#·#··········
+00000040   00 3E 00 DE 01 00 E1 00  05 00 04 00 03 00 03 00   ················
+00000050   03 00 00 00 0F 00 15 00  00 00 00 FF FF FF FF FF   ················
+00000060   FF FF FF FF FF 00 00 00  2D 00 00 00 00 00 00 00   ········-·······
+00000070   00 00 00 00 00 00 00 00  00                        ·········       
+</pre>
 
-* `5ef972069738a178a04d` _(Huffman)_
+**6. &#x1F534; SERVER [SE Introduced Revision](https://docs.polserver.com/packets/index.php?Packet=0xDC)**
 
-* `5401005700000338026AFFD8`
+<pre>00000000   DC 40 00 00 32 41 9F 28  79                        ·@··2A·(y       
+</pre>
 
-**5. &#x1F534; SERVER MobileStatus**
+**7. &#x1F535; CLIENT [Mega Cliloc](https://docs.polserver.com/packets/index.php?Packet=0xD6)**
 
-* `5b19c07d23e78f9870636d4235746779860000000070ce19d824c49958498932b15800b88d70eb3e3bc505c4b89712e20445600c58b162c58b162c5880900000000068` _(Huffman)_
+<pre>00000000   D6 00 07 40 00 00 32                               ···@··2         
+</pre>
 
-* `1100790000000147656E6572696320506C61796572000000000000000000000000000000000043004300060000230023000A00230023000A000A00000000002C002600DE0100E10005002C002C002C002C00000002000A00000000FFFFFFFFFFFFFFFFFFFF0000002D00000000000000000000000000000000`
+**8. &#x1F534; SERVER [Mega Cliloc](https://docs.polserver.com/packets/index.php?Packet=0xD6)**
 
-**6. &#x1F534; SERVER AttributesInfo**
+<pre>00000000   D6 00 41 00 01 40 00 00  32 00 00 01 9F 28 79 00   ··A··@··2····(y·
+00000010   0F 9E D5 00 00 00 10 5E  95 00 04 32 00 31 00 00   ·······^···2·1··
+00000020   10 5C 71 00 18 37 00 09  00 31 00 32 00 35 00 09   ·\q··7···1·2·5··
+00000030   00 31 00 38 00 09 00 35  00 35 00 30 00 00 00 00   ·1·8···5·5·0····
+00000040   00                                                 ·               
+</pre>
 
-* `8494191542aedc9d` _(Huffman)_
+**9. &#x1F535; CLIENT [Drop Item](https://docs.polserver.com/packets/index.php?Packet=0x08)**
 
-* `DC4000001840589978`
+<pre>00000000   08 40 00 00 3D 00 7E 00  64 00 0C 40 00 00 32      ·@··=·~·d··@··2 
+</pre>
 
-**7. &#x1F535; CLIENT AttributesQuery**
+**10. &#x1F534; SERVER [Play Sound Effect](https://docs.polserver.com/packets/index.php?Packet=0x54)**
 
-* `d6000740000018`
+<pre>00000000   54 01 00 48 00 00 0D AF  0A 0E 00 0E               T··H········    
+</pre>
 
-**8. &#x1F534; SERVER AttributesList**
+**11. &#x1F534; SERVER [Drop Item Approved](https://docs.polserver.com/packets/index.php?Packet=0x29)**
 
-* `e58963ea0c8810abb724ae92be301c70ebf3ac0092838bc34c323901888019024a311003203112524a52c00d` _(Huffman)_
+<pre>00000000   29                                                 )               
+</pre>
 
-* `D60041000140000018000000589978000F9ED5000000105E9500043100350000105C71001832000900310032003500090031003200090035003500300000000000`
+**12. &#x1F534; SERVER [Status Bar Info](https://docs.polserver.com/packets/index.php?Packet=0x11)**
 
-**7. &#x1F535; CLIENT PlaceItem**
+<pre>00000000   11 00 79 00 00 00 02 47  65 6E 65 72 69 63 20 50   ··y····Generic P
+00000010   6C 61 79 65 72 00 00 00  00 00 00 00 00 00 00 00   layer···········
+00000020   00 00 00 00 00 00 43 00  43 00 06 00 00 23 00 23   ······C·C····#·#
+00000030   00 0A 00 23 00 23 00 0A  00 0A 00 00 03 E8 00 02   ···#·#··········
+00000040   00 3E 00 DE 01 00 E1 00  05 00 04 00 03 00 03 00   ················
+00000050   03 00 00 00 0F 00 15 00  00 00 00 FF FF FF FF FF   ················
+00000060   FF FF FF FF FF 00 00 00  2D 00 00 00 00 00 00 00   ········-·······
+00000070   00 00 00 00 00 00 00 00  00                        ·········       
+</pre>
 
-* `08400000230061004e000440000018`
+**13. &#x1F534; SERVER [Add Item To Container](https://docs.polserver.com/packets/index.php?Packet=0x25)**
 
-**8. &#x1F534; SERVER PlaySound**
+<pre>00000000   25 40 00 00 3D 13 FF 00  00 01 00 7E 00 64 0C 40   %@··=······~·d·@
+00000010   00 00 32 00 00                                     ··2··           
+</pre>
 
-* `5ef887069738a178a04d` _(Huffman)_
+**14. &#x1F534; SERVER [SE Introduced Revision](https://docs.polserver.com/packets/index.php?Packet=0xDC)**
 
-* `5401004800000338026AFFD8`
+<pre>00000000   DC 40 00 00 3D 41 30 49  00                        ·@··=A0I·       
+</pre>
 
-**9. &#x1F534; SERVER PlaceApproved**
+**15. &#x1F534; SERVER [SE Introduced Revision](https://docs.polserver.com/packets/index.php?Packet=0xDC)**
 
-* `a568` _(Huffman)_
+<pre>00000000   DC 40 00 00 32 40 AE 4D  07                        ·@··2@·M·       
+</pre>
 
-* `29`
+**16. &#x1F535; CLIENT [Mega Cliloc](https://docs.polserver.com/packets/index.php?Packet=0xD6)**
 
-**10. &#x1F534; SERVER MobileStatus**
+<pre>00000000   D6 00 0B 40 00 00 32 40  00 00 3D                  ···@··2@··=     
+</pre>
 
-* `5b19c07d23e78f9870636d4235746779860000000070ce19d824c49958498932b15800b88d70eb3e3bc505c4b89712e20445600c58b162c58b162c5880900000000068` _(Huffman)_
+**17. &#x1F534; SERVER [Mega Cliloc](https://docs.polserver.com/packets/index.php?Packet=0xD6)**
 
-* `1100790000000147656E6572696320506C61796572000000000000000000000000000000000043004300060000230023000A00230023000A000A00000000002C002600DE0100E10005002C002C002C002C00000002000A00000000FFFFFFFFFFFFFFFFFFFF0000002D00000000000000000000000000000000`
+<pre>00000000   D6 00 41 00 01 40 00 00  32 00 00 00 AE 4D 07 00   ··A··@··2····M··
+00000010   0F 9E D5 00 00 00 10 5E  95 00 04 32 00 37 00 00   ·······^···2·7··
+00000020   10 5C 71 00 18 38 00 09  00 31 00 32 00 35 00 09   ·\q··8···1·2·5··
+00000030   00 32 00 34 00 09 00 35  00 35 00 30 00 00 00 00   ·2·4···5·5·0····
+00000040   00                                                 ·               
+</pre>
 
-**11. &#x1F534; SERVER EntityContentUpdate**
+**18. &#x1F534; SERVER [Mega Cliloc](https://docs.polserver.com/packets/index.php?Packet=0xD6)**
 
-* `5a5024ebe1c3e743ddd541910d` _(Huffman)_
-
-* `25400000230F5E0000010061004E04400000180000`
-
-**12. &#x1F534; SERVER AttributesInfo**
-
-* `8494093e1dd11c9ba0` _(Huffman)_
-
-* `DC40000023439C5B75`
-
-**13. &#x1F534; SERVER AttributesInfo**
-
-* `84941919c99101e3e8` _(Huffman)_
-
-* `DC4000001842EF68E7`
-
-**14. &#x1F535; CLIENT AttributesQuery**
-
-* `d6000b4000001840000023`
-
-**15. &#x1F534; SERVER AttributesList**
-
-* `e58963ea0c884532203c72ba4af8c071c3afceb902000e2f0d30c8a631100320494622005cc6224a494a5801a0` _(Huffman)_
-
-* `D60041000140000018000002EF68E7000F9ED5000000105E9500043200310000105C71001833000900310032003500090031003800090035003500300000000000`
-
-**16. &#x1F534; SERVER AttributesList**
-
-* `e58763ea049834ba23934aef4422038e1d7e453307173a6770029652c1c6014b2b4004c622006541c600f995932e2640928ec0e300c81d532960e29ca8071805840717cf18ac99731884cb9801a0` _(Huffman)_
-
-* `D600730001400000230000039C5B75000F9FBE000000105E950002360000102E33000631003000300000103130000A310033000900310037000010312F000A33002C0032003500730000103132000433003000001033C0000000103134000000102F1F000A3300380009003300380000000000`
-
-
-
-
-
-
+<pre>00000000   D6 00 71 00 01 40 00 00  3D 00 00 01 30 49 00 00   ··q··@··=···0I··
+00000010   0F A4 5F 00 00 00 10 5E  95 00 02 36 00 00 10 2E   ··_····^···6···.
+00000020   33 00 06 31 00 30 00 30  00 00 10 31 30 00 0A 31   3··1·0·0···10··1
+00000030   00 30 00 09 00 31 00 34  00 00 10 31 2F 00 08 32   ·0···1·4···1/··2
+00000040   00 2C 00 35 00 73 00 00  10 31 32 00 04 32 00 35   ·,·5·s···12··2·5
+00000050   00 00 10 33 C0 00 00 00  10 31 34 00 00 00 10 2F   ···3·····14····/
+00000060   1F 00 0A 33 00 31 00 09  00 33 00 31 00 00 00 00   ···3·1···3·1····
+00000070   00                                                 ·               
+</pre>
 
