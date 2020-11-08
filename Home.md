@@ -6,3 +6,4 @@ This is technical oriented. Packets are from [JustUO-KR](https://github.com/Leon
 * [Open character paperdoll](https://github.com/coreuo/coreuo/wiki/Open-character-paperdoll)
 * [Open character backpack](https://github.com/coreuo/coreuo/wiki/Open-character-backpack)
 * [Move item in container](https://github.com/coreuo/coreuo/wiki/Move-item-in-container)
+* [Add new mobile](https://github.com/coreuo/coreuo/wiki/Add-new-mobile)
